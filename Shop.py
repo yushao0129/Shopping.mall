@@ -189,6 +189,16 @@ PRODUCTS = {
     "description": "Nutriwise Melatonin Sleepwell 褪黑激素睡眠放鬆配方，每粒含 5 毫克褪黑激素，每瓶 90 粒膠囊。\n\n🌙 支持身體的自然睡眠週期\n\n🌙 幫助放鬆身心，適合偶爾需要睡眠幫助或調整日常作息時使用\n\n🌙 方便、無成癮性的配方\n\n🌙 幫助夜間放鬆，醒來後感覺神清氣爽",
     "usage": "- **食用方式**：建議依產品標示食用。\n- **保存方式**：請置於陰涼乾燥處，避免陽光直射與高溫潮濕。"
 },
+"polarvita_active_liver": {
+    "name": "🇳🇴Polarvita 挪威護肝(素食)膠囊 60粒",
+    "sub_name": "植物配方，日常護肝",
+    "image": "liver1.jpg",
+    "detail_image": "liver2.jpg",
+    "category": "health",
+    "is_recommended": False,
+    "description": "Polarvita ACTIVE LIVER 護肝素食膠囊，100% 純素植物配方，挪威製造，每瓶 60 粒。支持肝臟健康、維持正常肝功能。\n\n🌿 幫助維持肝臟的正常功能\n\n🌿 支持體內代謝與循環\n\n🌿 素食配方，安心補充\n\n🌿 適合長期保養、應酬較多或生活忙碌者",
+    "usage": "- **食用方式**：建議依產品標示食用。\n- **保存方式**：請置於陰涼乾燥處，避免陽光直射與高溫潮濕。"
+},
 "lerbolario_serum": {
     "name": "🇮🇹蕾莉歐海藻多元植物精華保濕液 50mL",
     "sub_name": "海藻萃取，清爽保濕",
