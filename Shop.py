@@ -170,7 +170,7 @@ PRODUCTS = {
    
 },
 "blueberry": {
-    "name": "🇳🇿紐西蘭藍莓護眼膠囊",
+    "name": "🇳🇴挪威藍莓護眼膠囊",
     "sub_name": "藍莓萃取，花青素，維生素C",
     "image": "blue.PNG",
     "detail_image": "blue2.PNG",
@@ -178,6 +178,16 @@ PRODUCTS = {
     "is_recommended": False,
     "description": "👁️ 守護靈魂之窗：\n花青素具有抗氧化能力，可協助減少自由基造成的氧化壓力。\n\n👁️ 舒緩長時間用眼：\n適合長時間看手機、電腦、開車及閱讀族群。\n\n👁️ 維持視覺健康：\n花青素與維生素C共同提供抗氧化保護，有助維持眼睛健康。\n\n👁️ 日常保養：\n適合作為每天的營養補充，幫助維持正常生理機能。",
     "usage": "- **日常補充**：每日早晚2粒。\n- **隨餐食用**：可搭配日常餐食一起補充。\n- **保存方式**：請置於陰涼乾燥處，避免陽光直射與高溫潮濕。"
+},
+"nutriwise_melatonin": {
+    "name": "🇨🇦Nutriwise 褪黑激素睡眠放鬆配方 5mg 90粒",
+    "sub_name": "支持身體的自然睡眠週期",
+    "image": "sleep1.jpg",
+    "detail_image": "sleep2.jpg",
+    "category": "health",
+    "is_recommended": False,
+    "description": "Nutriwise Melatonin Sleepwell 褪黑激素睡眠放鬆配方，每粒含 5 毫克褪黑激素，每瓶 90 粒膠囊。\n\n🌙 支持身體的自然睡眠週期\n\n🌙 幫助放鬆身心，適合偶爾需要睡眠幫助或調整日常作息時使用\n\n🌙 方便、無成癮性的配方\n\n🌙 幫助夜間放鬆，醒來後感覺神清氣爽",
+    "usage": "- **食用方式**：建議依產品標示食用。\n- **保存方式**：請置於陰涼乾燥處，避免陽光直射與高溫潮濕。"
 },
 "lerbolario_serum": {
     "name": "🇮🇹蕾莉歐海藻多元植物精華保濕液 50mL",
@@ -220,7 +230,7 @@ PRODUCTS = {
     "usage": "- **使用頻率**：每週 2 次。\n- **使用方式**：潔膚後均勻塗抹，避開眼周與唇周。\n- **免沖洗**：靜敷 20 分鐘後，將剩餘面膜輕輕按摩至吸收即可。"
 },
 "polarvita_omega3": {
-    "name": "🇳🇿Polarvita 高濃度深海魚油 90粒",
+    "name": "🇳🇴Polarvita 挪威高濃度深海魚油 90粒",
     "sub_name": "新配方，每2粒含 Omega-3 870mg",
     "image": "omega1.jpg",
     "detail_image": "omega2.jpg",
